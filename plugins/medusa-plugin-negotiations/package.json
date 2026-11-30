@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-negotiations",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "B2B price negotiations for Medusa v2: a signed-in customer asks for a price for a product, a variant or a whole cart, the team answers in one thread (reply, counter-offer, accept, reject, internal note), and the agreed price can become a draft order or the customer's cart. Admin in Polish and English.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",

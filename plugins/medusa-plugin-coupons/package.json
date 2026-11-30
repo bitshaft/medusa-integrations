@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-coupons",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Coupon panel for Medusa v2: one-sentence coupon summaries, a three-step wizard with live preview, per-customer and first-order limits, exclusive coupons, tiers, exclusions, unique single-use code batches and CSV export. Built on the Promotion Module, Polish and English admin.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",

@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-currency",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Fill variant prices in your store's other currencies from the base currency in Medusa v2: NBP exchange rates (or a fixed rate) with a margin, price-ending rounding, net or gross conversion across VAT rates, a preview before every save, and a history of who filled what at which rate.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",

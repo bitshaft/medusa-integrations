@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-back-in-stock",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Back in stock notifications for Medusa v2: customers ask to be told when a sold-out variant returns, and get an email when it is in stock again in their sales channel. Polish and English, admin page and product widget, with or without @bitshaft/medusa-plugin-emails.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",

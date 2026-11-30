@@ -4,6 +4,13 @@ All notable changes to `@bitshaft/medusa-plugin-negotiations`. The format follow
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org).
 
+## [0.1.1] - 2026-11-30
+
+### Fixed
+
+- Admin sidebar icon on mobile: the colored tile stays in the normal flow, so
+  it scrolls with the sidebar instead of staying where it first rendered.
+
 ## [0.1.0] - 2026-11-20
 
 First release.

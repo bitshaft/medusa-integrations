@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-loyalty",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Loyalty program for Medusa v2: points for orders and actions on an immutable ledger, rewards (discount codes and free gifts), customer tiers with multipliers, expiry and full history. Every rule is set by the store owner in the admin, in Polish and English.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",

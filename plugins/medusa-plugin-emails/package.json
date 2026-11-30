@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-emails",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Transactional emails for Medusa v2 in Polish and English: order, shipping, refund, return and account emails plus store team alerts, with React Email templates, Resend and SMTP providers, a send log and an admin UI.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",

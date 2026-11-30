@@ -1,6 +1,6 @@
 {
   "name": "@bitshaft/medusa-plugin-stripe",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Read-only Stripe insights for Medusa v2, next to the official Stripe payment provider: turnover, fees, payouts with their orders, disputes, payment details on every order and configuration checks with fixes. A GET-only client with an allow-list of paths; payments and refunds stay with the official provider.",
   "author": "Bitshaft (https://bitshaft.pl)",
   "license": "MIT",
